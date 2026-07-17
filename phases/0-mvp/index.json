@@ -32,7 +32,7 @@
       "status": "completed",
       "started_at": "2026-07-17T17:58:41+0900",
       "summary": "src/lib/{pickDailyProblem,dateSelection,grading}.ts에 부수효과 없는 순수 함수 3개를 TDD로 작성했고(유형→미해결 문제 랜덤 출제+전체 소진 시 초기화, 날짜 선택 가능 여부, 정확 일치 채점), 각 함수의 *.test.ts로 명시된 케이스를 모두 검증해 build/lint/test 통과 확인.",
-      "completed_at": "2026-07-17T18:02:00+0900"
+      "completed_at": "2026-07-17T18:01:47+0900"
     },
     {
       "step": 4,
