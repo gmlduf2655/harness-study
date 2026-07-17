@@ -24,7 +24,7 @@
       "status": "completed",
       "started_at": "2026-07-17T17:56:05+0900",
       "summary": "src/lib/problemBank.ts에 초1~3 7개 (grade,type) 조합 × 20문제씩 총 140개 사칙연산 문제를 작성했고, problemBank.test.ts로 문제 수/id 유일성/재계산 일치/음수 방지/나머지 0을 검증해 build/lint/test 모두 통과 확인.",
-      "completed_at": "2026-07-17T18:00:00+0900"
+      "completed_at": "2026-07-17T17:58:41+0900"
     },
     {
       "step": 3,
