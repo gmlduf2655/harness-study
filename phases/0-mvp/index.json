@@ -1,0 +1,54 @@
+{
+  "project": "Daily Math",
+  "phase": "0-mvp",
+  "steps": [
+    {
+      "step": 0,
+      "name": "project-setup",
+      "status": "completed",
+      "started_at": "2026-07-17T17:42:54+0900",
+      "summary": "Next.js(App Router)+TS strict+Tailwind을 루트에 초기화하고 src/{app,components,types,lib,services} 구조를 만들었으며, Vitest+RTL(vitest.config.ts, vitest.setup.ts)과 sanity 테스트를 추가해 build/lint/test 모두 통과 확인."
+    },
+    {
+      "step": 1,
+      "name": "core-types",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "problem-bank-content",
+      "status": "pending"
+    },
+    {
+      "step": 3,
+      "name": "core-logic",
+      "status": "pending"
+    },
+    {
+      "step": 4,
+      "name": "data-repositories",
+      "status": "pending"
+    },
+    {
+      "step": 5,
+      "name": "state-hooks",
+      "status": "pending"
+    },
+    {
+      "step": 6,
+      "name": "onboarding-flow",
+      "status": "pending"
+    },
+    {
+      "step": 7,
+      "name": "today-page",
+      "status": "pending"
+    },
+    {
+      "step": 8,
+      "name": "history-page",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-07-17T17:42:54+0900"
+}
