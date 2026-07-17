@@ -61,7 +61,10 @@
     {
       "step": 7,
       "name": "today-page",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-07-17T23:28:32+0900",
+      "summary": "src/components/TodayProblemView.tsx(useTodayProblem 기반, unsolved 시 문제+주관식 입력+제출, solved 시 내 답/정답/정답여부를 초록(#22c55e)·빨강(#ef4444)으로 표시, 1회성 제출)과 이를 RequireGradeProfile로 감싸 학년 변경/지난 기록 링크를 둔 src/app/page.tsx를 작성해 build/lint/test 모두 통과 확인.",
+      "completed_at": "2026-07-17T23:40:00+0900"
     },
     {
       "step": 8,
