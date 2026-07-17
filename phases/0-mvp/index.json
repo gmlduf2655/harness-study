@@ -16,7 +16,7 @@
       "status": "completed",
       "started_at": "2026-07-17T17:54:19+0900",
       "summary": "src/types/{curriculum,problem,gradeProfile,dailyRecord}.ts에 Grade/ProblemType/GRADE_PROBLEM_TYPES, Problem, GradeProfile, DailyRecord 타입을 정의했으며 build/test 모두 통과 확인.",
-      "completed_at": "2026-07-17T18:00:00+0900"
+      "completed_at": "2026-07-17T17:56:04+0900"
     },
     {
       "step": 2,
