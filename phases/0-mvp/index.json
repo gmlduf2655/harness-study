@@ -48,7 +48,7 @@
       "status": "completed",
       "started_at": "2026-07-17T18:03:52+0900",
       "summary": "src/lib/today.ts(getTodayKey)와 useGradeProfile/useTodayProblem/useAttemptHistory 훅을 작성했다. 각 훅은 저장소를 useEffect 내부에서만 초기화·조회하고(SSR 대비 초기값 null/loading), step3의 pickDailyProblem/isCorrectAnswer/isDateSelectable을 그대로 재사용한다. renderHook 기반 테스트로 로딩 전환, 오늘의 문제 unsolved→solved 전환과 중복 제출 에러, 히스토리 조회/선택 가능 여부를 검증해 build/lint/test 모두 통과 확인.",
-      "completed_at": "2026-07-17T18:12:00+0900"
+      "completed_at": "2026-07-17T18:11:19+0900"
     },
     {
       "step": 6,
