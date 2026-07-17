@@ -53,10 +53,10 @@
     {
       "step": 6,
       "name": "onboarding-flow",
-      "status": "error",
+      "status": "completed",
       "started_at": "2026-07-17T18:11:19+0900",
-      "error_message": "[3회 시도 후 실패] Step did not update status",
-      "failed_at": "2026-07-17T18:13:45+0900"
+      "summary": "src/components/{GradeSelect,RequireGradeProfile}.tsx와 src/app/onboarding/page.tsx를 작성했다(온보딩/학년 변경 겸용, 초1~3만 노출, 프로필 없으면 /onboarding으로 리다이렉트). React 19 @types/react에서 전역 JSX 네임스페이스가 제거되어 발생한 빌드 타입 에러(JSX.Element 미해결)를 react의 ReactElement/ReactNode named export로 교체해 수정, build/lint/test 모두 통과 확인.",
+      "completed_at": "2026-07-17T23:26:00+0900"
     },
     {
       "step": 7,
