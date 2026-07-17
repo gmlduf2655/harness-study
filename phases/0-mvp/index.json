@@ -72,7 +72,7 @@
       "status": "completed",
       "started_at": "2026-07-17T23:31:56+0900",
       "summary": "외부 라이브러리 없이 직접 구현한 src/components/HistoryCalendar.tsx(월간 그리드, 이전/다음 달 이동, 이번 달 초과 이동 불가, 선택 불가 날짜 클릭 시 안내 메시지)와 src/components/DailyRecordReview.tsx(문제/내 답/정답/정답여부 읽기 전용 표시)를 작성하고, useAttemptHistory 훅을 그대로 사용하는 src/app/history/page.tsx(날짜 미선택/기록 있음/오늘 미해결 3가지 상태 분기)를 추가해 build/lint/test 모두 통과 확인.",
-      "completed_at": "2026-07-17T23:45:00+0900"
+      "completed_at": "2026-07-17T23:37:17+0900"
     }
   ],
   "created_at": "2026-07-17T17:42:54+0900"
