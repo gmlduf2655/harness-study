@@ -40,7 +40,7 @@
       "status": "completed",
       "started_at": "2026-07-17T18:01:47+0900",
       "summary": "src/services/{problemRepository,gradeProfileRepository,attemptRepository}.ts에 인터페이스+localStorage 구현체를 작성했다(문제는 PROBLEM_BANK 래핑, 프로필/기록은 네임스페이스 키로 저장, save는 date 기준 upsert, getAll은 파싱 실패 시 빈 배열). build/lint/test 모두 통과 확인.",
-      "completed_at": "2026-07-17T18:04:00+0900"
+      "completed_at": "2026-07-17T18:03:52+0900"
     },
     {
       "step": 5,
