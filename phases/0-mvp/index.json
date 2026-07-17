@@ -7,12 +7,16 @@
       "name": "project-setup",
       "status": "completed",
       "started_at": "2026-07-17T17:42:54+0900",
-      "summary": "Next.js(App Router)+TS strict+Tailwind을 루트에 초기화하고 src/{app,components,types,lib,services} 구조를 만들었으며, Vitest+RTL(vitest.config.ts, vitest.setup.ts)과 sanity 테스트를 추가해 build/lint/test 모두 통과 확인."
+      "summary": "Next.js(App Router)+TS strict+Tailwind을 루트에 초기화하고 src/{app,components,types,lib,services} 구조를 만들었으며, Vitest+RTL(vitest.config.ts, vitest.setup.ts)과 sanity 테스트를 추가해 build/lint/test 모두 통과 확인.",
+      "completed_at": "2026-07-17T17:52:31+0900"
     },
     {
       "step": 1,
       "name": "core-types",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-07-17T17:54:19+0900",
+      "summary": "src/types/{curriculum,problem,gradeProfile,dailyRecord}.ts에 Grade/ProblemType/GRADE_PROBLEM_TYPES, Problem, GradeProfile, DailyRecord 타입을 정의했으며 build/test 모두 통과 확인.",
+      "completed_at": "2026-07-17T18:00:00+0900"
     },
     {
       "step": 2,
