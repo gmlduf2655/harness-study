@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactElement } from "react";
 import type { Grade } from "../types/curriculum";
 
 export interface GradeSelectProps {
@@ -13,7 +14,7 @@ const GRADE_OPTIONS: { grade: Grade; label: string }[] = [
   { grade: "elementary-3", label: "초등학교 3학년" },
 ];
 
-export function GradeSelect(props: GradeSelectProps): JSX.Element {
+export function GradeSelect(props: GradeSelectProps): ReactElement {
   const { value, onSelect } = props;
 
   return (

@@ -1,11 +1,12 @@
 "use client";
 
+import type { ReactElement } from "react";
 import { useRouter } from "next/navigation";
 import { GradeSelect } from "../../components/GradeSelect";
 import { useGradeProfile } from "../../lib/useGradeProfile";
 import type { Grade } from "../../types/curriculum";
 
-export default function OnboardingPage(): JSX.Element {
+export default function OnboardingPage(): ReactElement {
   const router = useRouter();
   const { grade, isLoading, setGrade } = useGradeProfile();
 
